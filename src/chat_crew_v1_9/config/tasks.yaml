@@ -1,0 +1,13 @@
+chat_task:
+  description: >
+    Respond to the following user message in a helpful and engaging way:
+
+    {message}
+
+    Provide a clear, accurate, and friendly response. If the message is a
+    question, answer it thoroughly. If it's a request, fulfill it as best
+    you can. If it's casual conversation, respond naturally.
+  expected_output: >
+    A helpful, clear, and friendly response to the user's message.
+    No preamble — go straight to the answer or response.
+  agent: chat_assistant
